@@ -1,0 +1,219 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: wayland
+Upstream-Contact: https://gitlab.freedesktop.org/wayland/wayland/-/issues
+Source: https://gitlab.freedesktop.org/wayland/wayland
+ tag 1.26.0 (commit 87cc8a8728a923fc57938faa81ba0e74f34ecdc7)
+Files-Excluded: *
+Files-Included:
+ COPYING
+ cursor/cursor-data.h
+ cursor/meson.build
+ cursor/os-compatibility.c
+ cursor/os-compatibility.h
+ cursor/wayland-cursor.c
+ cursor/wayland-cursor.h
+ cursor/xcursor.c
+ cursor/xcursor.h
+ egl/meson.build
+ egl/wayland-egl-backend.h
+ egl/wayland-egl-core.h
+ egl/wayland-egl.c
+ egl/wayland-egl.h
+ meson.build
+ meson_options.txt
+ protocol/wayland.dtd
+ protocol/wayland.xml
+ src/connection.c
+ src/embed.py
+ src/meson.build
+ src/scanner.c
+ src/timespec-util.h
+ src/wayland-client-core.h
+ src/wayland-client.c
+ src/wayland-client.h
+ src/wayland-os.c
+ src/wayland-os.h
+ src/wayland-private.h
+ src/wayland-server-core.h
+ src/wayland-server-private.h
+ src/wayland-server.c
+ src/wayland-server.h
+ src/wayland-shm.c
+ src/wayland-util.c
+ src/wayland-util.h
+ src/wayland-version.h.in
+ wayland-scanner.m4
+ wayland-scanner.mk
+
+Files: *
+Copyright: 2008-2012 Kristian Høgsberg
+ 2010-2012 Intel Corporation
+ 2011 Benjamin Franzke
+ 2012 Collabora, Ltd.
+License: MIT
+
+Files: cursor/cursor-data.h
+Copyright: 1999 SuSE, Inc.
+License: MIT
+
+Files: cursor/os-compatibility.c
+ cursor/os-compatibility.h
+ src/wayland-os.c
+ src/wayland-os.h
+Copyright: 2012 Collabora, Ltd.
+License: MIT
+
+Files: cursor/xcursor.c
+ cursor/xcursor.h
+Copyright: 2002 Keith Packard
+License: MIT
+
+Files: egl/wayland-egl-backend.h
+Copyright: 2011 Benjamin Franzke
+License: MIT
+
+Files: egl/wayland-egl-core.h
+ egl/wayland-egl.c
+ egl/wayland-egl.h
+Copyright: 2011 Kristian Høgsberg
+ 2011 Benjamin Franzke
+License: MIT
+
+Files: protocol/wayland.xml
+Copyright: 2008-2011 Kristian Høgsberg
+ 2010-2011 Intel Corporation
+ 2012-2013 Collabora, Ltd.
+License: MIT
+
+Files: src/connection.c
+Copyright: 2008 Kristian Høgsberg
+ 2013 Jason Ekstrand
+License: MIT
+
+Files: src/embed.py
+Copyright: 2020 Simon Ser
+License: MIT
+
+Files: src/scanner.c
+Copyright: 2008-2011 Kristian Høgsberg
+ 2011 Intel Corporation
+ 2015 Red Hat, Inc.
+License: MIT
+
+Files: src/timespec-util.h
+Copyright: 2014-2015 Collabora, Ltd.
+License: MIT
+
+Files: src/wayland-client-core.h
+ src/wayland-client.h
+ src/wayland-server-core.h
+ src/wayland-server.c
+ src/wayland-server.h
+ src/wayland-shm.c
+ src/wayland-util.h
+Copyright: 2008 Kristian Høgsberg
+License: MIT
+
+Files: src/wayland-client.c
+Copyright: 2008-2012 Kristian Høgsberg
+ 2010-2012 Intel Corporation
+License: MIT
+
+Files: src/wayland-private.h
+ src/wayland-server-private.h
+Copyright: 2008-2011 Kristian Høgsberg
+ 2011 Intel Corporation
+ 2013 Jason Ekstrand
+License: MIT
+
+Files: src/wayland-util.c
+Copyright: 2008-2011 Kristian Høgsberg
+ 2011 Intel Corporation
+License: MIT
+
+Files: debian/*
+Copyright: 2026 The Blueberry Pie OS Authors
+License: BSD-2-Clause
+
+Files: debian/patches/*
+Copyright: 2008-2012 Kristian Høgsberg
+ 2010-2012 Intel Corporation
+ 2011 Benjamin Franzke
+ 2012 Collabora, Ltd.
+ 2013 Jason Ekstrand
+ 2026 The Blueberry Pie OS Authors
+License: MIT
+
+Files: debian/build/obj/config.h
+ debian/build/obj/meson-private/wayland-client.pc
+ debian/build/obj/meson-private/wayland-cursor.pc
+ debian/build/obj/meson-private/wayland-egl-backend.pc
+ debian/build/obj/meson-private/wayland-egl.pc
+ debian/build/obj/meson-private/wayland-server.pc
+Copyright: 2008-2012 Kristian Høgsberg
+ 2010-2012 Intel Corporation
+ 2011 Benjamin Franzke
+ 2012 Collabora, Ltd.
+License: MIT
+
+Files: debian/build/obj/src/wayland-client-protocol-core.h
+ debian/build/obj/src/wayland-client-protocol.h
+ debian/build/obj/src/wayland-protocol.c
+ debian/build/obj/src/wayland-server-protocol-core.h
+ debian/build/obj/src/wayland-server-protocol.h
+Copyright: 2008-2011 Kristian Høgsberg
+ 2010-2011 Intel Corporation
+ 2012-2013 Collabora, Ltd.
+ 2015 Red Hat, Inc.
+License: MIT
+
+Files: cursor/wayland-cursor.c
+ cursor/wayland-cursor.h
+ debian/build/obj/src/wayland-version.h
+ src/wayland-version.h.in
+Copyright: 2012 Intel Corporation
+License: MIT
+
+License: BSD-2-Clause
+ Redistribution and use in source and binary forms, with or without
+ modification, are permitted provided that the following conditions are
+ met:
+ .
+ 1. Redistributions of source code must retain the above copyright
+ notice, this list of conditions and the following disclaimer.
+ .
+ 2. Redistributions in binary form must reproduce the above copyright
+ notice, this list of conditions and the following disclaimer in the
+ documentation and/or other materials provided with the distribution.
+ .
+ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS
+ IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED
+ TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A
+ PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+ HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+ SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED
+ TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR
+ PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF
+ LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+ NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+License: MIT
+ Permission is hereby granted, free of charge, to any person obtaining a
+ copy of this software and associated documentation files (the "Software"),
+ to deal in the Software without restriction, including without limitation
+ the rights to use, copy, modify, merge, publish, distribute, sublicense,
+ and/or sell copies of the Software, and to permit persons to whom the
+ Software is furnished to do so, subject to the following conditions:
+ .
+ The above copyright notice and this permission notice (including the next
+ paragraph) shall be included in all copies or substantial portions of the
+ Software.
+ .
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.  IN NO EVENT SHALL
+ THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+ FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+ DEALINGS IN THE SOFTWARE.

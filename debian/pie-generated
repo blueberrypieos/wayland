@@ -1,0 +1,12 @@
+debian/build/obj/config.h
+debian/build/obj/meson-private/wayland-client.pc
+debian/build/obj/meson-private/wayland-cursor.pc
+debian/build/obj/meson-private/wayland-egl-backend.pc
+debian/build/obj/meson-private/wayland-egl.pc
+debian/build/obj/meson-private/wayland-server.pc
+debian/build/obj/src/wayland-client-protocol-core.h
+debian/build/obj/src/wayland-client-protocol.h
+debian/build/obj/src/wayland-protocol.c
+debian/build/obj/src/wayland-server-protocol-core.h
+debian/build/obj/src/wayland-server-protocol.h
+debian/build/obj/src/wayland-version.h

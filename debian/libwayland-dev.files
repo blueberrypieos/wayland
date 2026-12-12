@@ -1,0 +1,4 @@
+usr/include/*
+usr/lib/pkgconfig/*
+usr/share/wayland/wayland.dtd
+usr/share/wayland/wayland.xml

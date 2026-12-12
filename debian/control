@@ -1,0 +1,25 @@
+Source: wayland
+Section: community/libs
+Priority: optional
+Maintainer: Maxwell <maxwell@blueberrypieos.com>
+Build-Depends: pietoolchain-host (>= 0.3.3), pietoolchain-sdk (>= 0.3.1),
+ meson (>= 0.64.0), ninja-build:native, python3:native, libexpat1-dev:native,
+ libffi-dev (>= 3.8.3+ds1-1)
+Standards-Version: 4.7.4
+Homepage: https://wayland.freedesktop.org/
+Vcs-Git: https://github.com/blueberrypieos/wayland.git -b blueberry-pie-os/latest
+Vcs-Browser: https://github.com/blueberrypieos/wayland
+Rules-Requires-Root: no
+
+Package: libwayland
+Architecture: darwin-arm64
+Depends: libffi (>= 3.8.3+ds1-1), libsystem (>= 1356-3)
+Description: Wayland client, server, cursor and EGL libraries
+ Libraries for the Wayland protocol, with an event loop on kqueue.
+
+Package: libwayland-dev
+Section: community/libdevel
+Architecture: darwin-arm64
+Depends: libwayland (= ${binary:Version}), libffi-dev (>= 3.8.3+ds1-1)
+Description: Wayland development files
+ Headers, pkg-config files and the core protocol XML and DTD.
