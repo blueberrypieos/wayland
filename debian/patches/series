@@ -1,1 +1,3 @@
 0001-kqueue-event-loop.patch
+0002-client-end-of-connection.patch
+0003-largest-message.patch

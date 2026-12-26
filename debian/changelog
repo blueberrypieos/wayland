@@ -1,3 +1,12 @@
+wayland (1.26.0+ds1-2) blueberry-pie-os; urgency=medium
+
+  * Report an error to a program when the compositor closes the connection in
+    the middle of a message. The program used a whole processor and never
+    ended.
+  * Read the last byte of a message of 4096 bytes when it arrives on its own.
+
+ -- Maxwell <maxwell@blueberrypieos.com>  Fri, 25 Dec 2026 04:16:43 +0000
+
 wayland (1.26.0+ds1-1) blueberry-pie-os; urgency=medium
 
   * wayland 1.26.0

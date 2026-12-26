@@ -1,0 +1,39 @@
+Description: Report the end of the connection when part of a message is left
+ A compositor can end a connection in the middle of a message. The client
+ then read the end of the connection again and again and never returned
+ from wl_display_dispatch(). When the connection has ended and nothing new
+ was read, wl_connection_read() returns 0, and the client gets the error
+ EPIPE. Whole messages before the end are read first.
+Author: The Blueberry Pie OS Authors
+Forwarded: no
+Last-Update: 2026-12-25
+---
+--- a/src/connection.c
++++ b/src/connection.c
+@@ -25,6 +25,7 @@
+  */
+ 
+ /* Modified 2026-12-12: make the connection socket non-blocking on PIE (MIT licence). */
++/* Modified 2026-12-25: report the end of the connection when part of a message is left (MIT licence). */
+ #define _GNU_SOURCE
+ 
+ #include "../config.h"
+@@ -535,6 +536,7 @@
+ 	struct msghdr msg;
+ 	char cmsg[CLEN];
+ 	int len, count, ret;
++	int old_size = ring_buffer_size(&connection->in);
+ 
+ 	while (1) {
+ 		int data_size = ring_buffer_size(&connection->in);
+@@ -561,8 +563,8 @@
+ 		} while (len < 0 && errno == EINTR);
+ 
+ 		if (len == 0) {
+-		    /* EOF, return previously read data first */
+-		    return data_size;
++		    /* EOF, return newly read data first */
++		    return data_size > old_size ? data_size : 0;
+ 		}
+ 		if (len < 0) {
+ 		    if (errno == EAGAIN && data_size > 0) {

@@ -1,0 +1,27 @@
+Description: Read the last byte of a message of the largest size
+ With 4095 bytes in the buffer the connection counted as full. The last
+ byte of a message of 4096 bytes was never read when it arrived on its own,
+ and the reader used a whole processor. The buffer is full at 4096 bytes.
+Author: The Blueberry Pie OS Authors
+Forwarded: no
+Last-Update: 2026-12-25
+---
+--- a/src/connection.c
++++ b/src/connection.c
+@@ -26,6 +26,7 @@
+ 
+ /* Modified 2026-12-12: make the connection socket non-blocking on PIE (MIT licence). */
+ /* Modified 2026-12-25: report the end of the connection when part of a message is left (MIT licence). */
++/* Modified 2026-12-25: read the last byte of a message of the largest size (MIT licence). */
+ #define _GNU_SOURCE
+ 
+ #include "../config.h"
+@@ -249,7 +250,7 @@
+ 	size_t net_size = ring_buffer_size(b) + 1;
+ 	size_t size_bits = ring_buffer_get_bits_for_size(b, net_size);
+ 
+-	return net_size >= size_pot(size_bits);
++	return net_size > size_pot(size_bits);
+ }
+ 
+ static int
